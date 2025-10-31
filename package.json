@@ -1,0 +1,31 @@
+{
+  "name": "linkedin-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LinkedIn MCP server for creating and managing posts with AI-powered content generation and screenshot capabilities",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "bun src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target node",
+    "start": "bun run dist/index.js",
+    "test": "bun test"
+  },
+  "keywords": ["mcp", "linkedin", "automation", "ai", "screenshots"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "puppeteer": "^21.0.0",
+    "sharp": "^0.33.0",
+    "highlight.js": "^11.9.0",
+    "dotenv": "^16.3.1",
+    "zod": "^3.22.4",
+    "@google/generative-ai": "^0.2.0",
+    "openai": "^4.20.0",
+    "simple-git": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.3.0"
+  }
+}
